@@ -8,12 +8,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0125-valid-palindrome](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0344-reverse-string) |
+| [1768-merge-strings-alternately](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/1768-merge-strings-alternately) |
 ## String
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0344-reverse-string) |
 | [1108-defanging-an-ip-address](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/1108-defanging-an-ip-address) |
+| [1768-merge-strings-alternately](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/1768-merge-strings-alternately) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 ## Array
 |  |
