@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0345-reverse-vowels-of-a-string) |
+| [0709-to-lower-case](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0709-to-lower-case) |
 | [1108-defanging-an-ip-address](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/1108-defanging-an-ip-address) |
 | [1768-merge-strings-alternately](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/1768-merge-strings-alternately) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
