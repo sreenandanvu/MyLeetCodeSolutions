@@ -21,19 +21,30 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0771-jewels-and-stones](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0771-jewels-and-stones) |
 | [1108-defanging-an-ip-address](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/1108-defanging-an-ip-address) |
 | [1678-goal-parser-interpretation](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/1678-goal-parser-interpretation) |
+| [1684-count-the-number-of-consistent-strings](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1768-merge-strings-alternately](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/1768-merge-strings-alternately) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 ## Array
 |  |
 | ------- |
+| [1684-count-the-number-of-consistent-strings](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 ## Hash Table
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0242-valid-anagram) |
 | [0771-jewels-and-stones](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0771-jewels-and-stones) |
+| [1684-count-the-number-of-consistent-strings](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/1684-count-the-number-of-consistent-strings) |
 ## Sorting
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0242-valid-anagram) |
+## Bit Manipulation
+|  |
+| ------- |
+| [1684-count-the-number-of-consistent-strings](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/1684-count-the-number-of-consistent-strings) |
+## Counting
+|  |
+| ------- |
+| [1684-count-the-number-of-consistent-strings](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/1684-count-the-number-of-consistent-strings) |
 <!---LeetCode Topics End-->
