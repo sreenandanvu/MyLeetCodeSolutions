@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0014-longest-common-prefix) |
 | [0189-rotate-array](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0189-rotate-array) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0747-largest-number-at-least-twice-of-others) |
+| [1636-sort-array-by-increasing-frequency](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 ## Hash Table
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0451-sort-characters-by-frequency) |
 | [0771-jewels-and-stones](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0771-jewels-and-stones) |
+| [1636-sort-array-by-increasing-frequency](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1935-maximum-number-of-words-you-can-type](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/1935-maximum-number-of-words-you-can-type) |
 ## Sorting
@@ -56,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0242-valid-anagram) |
 | [0451-sort-characters-by-frequency](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0451-sort-characters-by-frequency) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0747-largest-number-at-least-twice-of-others) |
+| [1636-sort-array-by-increasing-frequency](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/1636-sort-array-by-increasing-frequency) |
 ## Bit Manipulation
 |  |
 | ------- |
