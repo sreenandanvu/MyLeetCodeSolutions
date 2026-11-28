@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1678-goal-parser-interpretation](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/1678-goal-parser-interpretation) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1768-merge-strings-alternately](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/1768-merge-strings-alternately) |
+| [1935-maximum-number-of-words-you-can-type](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/1935-maximum-number-of-words-you-can-type) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 ## Array
 |  |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0451-sort-characters-by-frequency) |
 | [0771-jewels-and-stones](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0771-jewels-and-stones) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/1684-count-the-number-of-consistent-strings) |
+| [1935-maximum-number-of-words-you-can-type](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/1935-maximum-number-of-words-you-can-type) |
 ## Sorting
 |  |
 | ------- |
