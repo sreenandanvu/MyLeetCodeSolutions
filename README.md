@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0014-longest-common-prefix) |
 | [0189-rotate-array](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0189-rotate-array) |
+| [0506-relative-ranks](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0506-relative-ranks) |
 | [0628-maximum-product-of-three-numbers](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0896-monotonic-array](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0896-monotonic-array) |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0242-valid-anagram](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0242-valid-anagram) |
 | [0451-sort-characters-by-frequency](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0451-sort-characters-by-frequency) |
+| [0506-relative-ranks](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0506-relative-ranks) |
 | [0628-maximum-product-of-three-numbers](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/1636-sort-array-by-increasing-frequency) |
@@ -81,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0451-sort-characters-by-frequency) |
+| [0506-relative-ranks](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0506-relative-ranks) |
 ## Bucket Sort
 |  |
 | ------- |
