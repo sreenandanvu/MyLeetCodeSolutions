@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0014-longest-common-prefix) |
+| [0136-single-number](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0136-single-number) |
 | [0189-rotate-array](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0189-rotate-array) |
 | [0485-max-consecutive-ones](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0485-max-consecutive-ones) |
 | [0506-relative-ranks](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0506-relative-ranks) |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0136-single-number](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0136-single-number) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/1684-count-the-number-of-consistent-strings) |
 ## Counting
 |  |
