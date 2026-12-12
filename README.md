@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0014-longest-common-prefix) |
 | [0189-rotate-array](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0189-rotate-array) |
+| [0485-max-consecutive-ones](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0485-max-consecutive-ones) |
 | [0506-relative-ranks](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0506-relative-ranks) |
 | [0628-maximum-product-of-three-numbers](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0747-largest-number-at-least-twice-of-others) |
