@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0125-valid-palindrome](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0392-is-subsequence) |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0014-longest-common-prefix) |
 | [0136-single-number](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0136-single-number) |
 | [0189-rotate-array](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0485-max-consecutive-ones) |
 | [0506-relative-ranks](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0506-relative-ranks) |
 | [0628-maximum-product-of-three-numbers](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0628-maximum-product-of-three-numbers) |
