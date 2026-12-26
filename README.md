@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1684-count-the-number-of-consistent-strings](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [3842-toggle-light-bulbs](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1636-sort-array-by-increasing-frequency](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1935-maximum-number-of-words-you-can-type](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/1935-maximum-number-of-words-you-can-type) |
+| [3842-toggle-light-bulbs](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
 | ------- |
@@ -78,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/1636-sort-array-by-increasing-frequency) |
+| [3842-toggle-light-bulbs](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/3842-toggle-light-bulbs) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -177,4 +180,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0134-gas-station](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0134-gas-station) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
