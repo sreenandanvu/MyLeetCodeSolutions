@@ -6,4 +6,5 @@ class Solution:
             return "Orange"
         elif 30<timer<=90:
             return "Red"
-        return "Invalid"
+        else:
+            return "Invalid"
