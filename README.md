@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1768-merge-strings-alternately](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/1768-merge-strings-alternately) |
 | [1935-maximum-number-of-words-you-can-type](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/1935-maximum-number-of-words-you-can-type) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
+| [3894-traffic-signal-color](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -141,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0672-bulb-switcher-ii](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0672-bulb-switcher-ii) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [3894-traffic-signal-color](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
@@ -187,4 +189,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
