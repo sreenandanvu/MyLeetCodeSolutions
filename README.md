@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0015-3sum) |
+| [0048-rotate-image](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0048-rotate-image) |
 | [0075-sort-colors](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0088-merge-sorted-array) |
 | [0134-gas-station](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0134-gas-station) |
@@ -148,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0002-add-two-numbers) |
+| [0048-rotate-image](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0048-rotate-image) |
 | [0069-sqrtx](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0189-rotate-array) |
 | [0319-bulb-switcher](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0319-bulb-switcher) |
@@ -238,4 +240,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0238-product-of-array-except-self) |
+## Matrix
+|  |
+| ------- |
+| [0048-rotate-image](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0048-rotate-image) |
 <!---LeetCode Topics End-->
