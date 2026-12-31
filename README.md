@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0015-3sum) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0075-sort-colors](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0189-rotate-array) |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0015-3sum) |
+| [0075-sort-colors](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0088-merge-sorted-array) |
 | [0134-gas-station](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0134-gas-station) |
 | [0136-single-number](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0136-single-number) |
@@ -78,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0015-3sum) |
+| [0075-sort-colors](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0088-merge-sorted-array) |
 | [0242-valid-anagram](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0242-valid-anagram) |
 | [0451-sort-characters-by-frequency](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0451-sort-characters-by-frequency) |
@@ -219,4 +222,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0881-boats-to-save-people](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0881-boats-to-save-people) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
