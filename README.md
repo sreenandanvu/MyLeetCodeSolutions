@@ -206,4 +206,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/0069-sqrtx) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/sreenandanvu/MyLeetCodeSolutions/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
